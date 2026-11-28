@@ -1,0 +1,4 @@
+Flask==3.1.3
+gunicorn==25.0.3
+# optional: shared rate limit across workers (set PDF_TOOLKIT_REDIS_URL)
+redis==8.1.0
